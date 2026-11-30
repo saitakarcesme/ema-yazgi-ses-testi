@@ -1,0 +1,9 @@
+eslesme,3090_sayisi,ilk_pcm_p50_ms_12_replik,ilk_pcm_p95_ms_12_replik,duyulur_soz_arasi_medyan_ms_3_gecis,rtf
+yazgi,1,171.91,182.57,296,0.1534
+yazgi,2,180.07,186.69,313,0.1579
+ema-kadin,1,102.62,173.06,344,0.0857
+ema-kadin,2,102.78,193.05,354,0.0914
+ema-erkek,1,100.13,176.74,343,0.0825
+ema-erkek,2,102.65,192.95,354,0.0874
+ema,1,18.56,20.36,144,0.0137
+ema,2,19.64,23.47,141,0.0146
